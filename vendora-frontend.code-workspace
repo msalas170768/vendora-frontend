@@ -1,0 +1,19 @@
+{
+  "folders": [
+    { "name": "(root)", "path": "." },
+    { "name": "📦 ui", "path": "packages/ui" },
+    { "name": "📦 api-client", "path": "packages/api-client" },
+    { "name": "📦 auth", "path": "packages/auth" },
+    { "name": "📦 realtime", "path": "packages/realtime" },
+    { "name": "📦 shared", "path": "packages/shared" },
+    { "name": "🏪 tu-tienda", "path": "apps/tu-tienda" },
+    { "name": "🏥 tu-consultorio", "path": "apps/tu-consultorio" },
+    { "name": "🍽 tu-restaurante", "path": "apps/tu-restaurante" }
+  ],
+  "settings": {
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "typescript.enablePromptUseWorkspaceTsdk": true,
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}

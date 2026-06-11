@@ -1,0 +1,22 @@
+{
+  "name": "vendora-frontend",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev:tienda": "pnpm --filter @vendora/app-tienda dev",
+    "dev:consultorio": "pnpm --filter @vendora/app-consultorio dev",
+    "dev:restaurante": "pnpm --filter @vendora/app-restaurante dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "type-check": "pnpm -r type-check",
+    "codegen": "pnpm --filter @vendora/api-client codegen"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^20.0.0"
+  }
+}
